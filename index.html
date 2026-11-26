@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Train ticket reservation form">
+    <title>RailBook - Train Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+    <header class="hero">
+        <div class="logo">🚆 RAILBOOK</div>
+        <p class="tagline">Your journey begins here</p>
+        <h1>Train Ticket Reservation</h1>
+        <p>Book your next journey with comfort and ease.</p>
+    </header>
+
+    <main class="booking-card">
+        <div class="section-heading">
+            <span class="heading-icon">🎫</span>
+            <div>
+                <h2>Reservation Details</h2>
+                <p>Fill in the details to plan your journey.</p>
+            </div>
+        </div>
+
+        <form action="#" method="get">
+
+            <h3>01. Passenger Information</h3>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your full name"
+                        minlength="3" maxlength="60"
+                        pattern="[A-Za-z ]{3,60}" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="example@email.com" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Mobile Number *</label>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="10-digit mobile number"
+                        pattern="[6-9][0-9]{9}" required>
+                </div>
+
+                <div class="field">
+                    <label for="age">Age *</label>
+                    <input type="number" id="age" name="age"
+                        min="1" max="120" placeholder="Enter age" required>
+                </div>
+            </div>
+
+            <h3>02. Journey Details</h3>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label for="from">From Station *</label>
+                    <input type="text" id="from" name="from"
+                        placeholder="Departure station" required>
+                </div>
+
+                <div class="field">
+                    <label for="to">To Station *</label>
+                    <input type="text" id="to" name="to"
+                        placeholder="Destination station" required>
+                </div>
+
+                <div class="field">
+                    <label for="date">Journey Date *</label>
+                    <input type="date" id="date" name="date"
+                        min="2026-11-26" required>
+                </div>
+
+                <div class="field">
+                    <label for="train">Train Number / Name</label>
+                    <input type="text" id="train" name="train"
+                        placeholder="Enter train details">
+                </div>
+
+                <div class="field">
+                    <label for="class">Travel Class *</label>
+                    <select id="class" name="class" required>
+                        <option value="">Select class</option>
+                        <option value="1A">AC First Class (1A)</option>
+                        <option value="2A">AC 2 Tier (2A)</option>
+                        <option value="3A">AC 3 Tier (3A)</option>
+                        <option value="SL">Sleeper (SL)</option>
+                        <option value="CC">Chair Car (CC)</option>
+                        <option value="2S">Second Sitting (2S)</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="passengers">Number of Passengers *</label>
+                    <input type="number" id="passengers"
+                        name="passengers" min="1" max="6"
+                        value="1" required>
+                </div>
+
+                <div class="field">
+                    <label for="quota">Reservation Quota</label>
+                    <select id="quota" name="quota">
+                        <option value="general">General</option>
+                        <option value="ladies">Ladies</option>
+                        <option value="tatkal">Tatkal</option>
+                        <option value="senior">Senior Citizen</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="berth">Berth Preference</label>
+                    <select id="berth" name="berth">
+                        <option value="no-preference">No Preference</option>
+                        <option value="lower">Lower Berth</option>
+                        <option value="middle">Middle Berth</option>
+                        <option value="upper">Upper Berth</option>
+                        <option value="side-lower">Side Lower</option>
+                        <option value="side-upper">Side Upper</option>
+                    </select>
+                </div>
+            </div>
+
+            <h3>03. Additional Information</h3>
+
+            <div class="field">
+                <label for="requests">Special Requests</label>
+                <textarea id="requests" name="requests"
+                    rows="4" maxlength="300"
+                    placeholder="Enter any special requirements..."></textarea>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I confirm that the information provided is correct
+                    and I agree to the booking terms. *
+                </label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">
+                    ✓ Submit Reservation
+                </button>
+                <button type="reset" class="reset-btn">
+                    ↺ Reset Form
+                </button>
+            </div>
+
+            <p class="note">* Mandatory fields. Please verify your
+                details before submitting.</p>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 RailBook | Train Ticket Reservation System</p>
+    </footer>
+</div>
+
+</body>
+</html>
